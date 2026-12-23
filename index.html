@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<div class="glow" aria-hidden="true"></div>
+<div class="embers" aria-hidden="true"><i style="left:41%;animation-duration:10.7s;animation-delay:-4.3s;--x:-78px"></i><i style="left:9%;animation-duration:9.9s;animation-delay:-1.0s;--x:59px"></i><i style="left:7%;animation-duration:10.5s;animation-delay:-2.4s;--x:-68px"></i><i style="left:55%;animation-duration:7.5s;animation-delay:-2.6s;--x:51px"></i><i style="left:54%;animation-duration:5.4s;animation-delay:-6.2s;--x:152px"></i><i style="left:28%;animation-duration:8.8s;animation-delay:-6.4s;--x:-75px"></i><i style="left:73%;animation-duration:8.5s;animation-delay:-0.5s;--x:-34px"></i><i style="left:5%;animation-duration:8.3s;animation-delay:-1.5s;--x:17px"></i><i style="left:18%;animation-duration:8.2s;animation-delay:-6.3s;--x:53px"></i><i style="left:87%;animation-duration:6.1s;animation-delay:-6.4s;--x:73px"></i><i style="left:24%;animation-duration:7.2s;animation-delay:-6.0s;--x:-74px"></i><i style="left:72%;animation-duration:5.4s;animation-delay:-2.3s;--x:84px"></i><i style="left:68%;animation-duration:7.6s;animation-delay:-3.5s;--x:59px"></i><i style="left:58%;animation-duration:7.2s;animation-delay:-2.7s;--x:-44px"></i><i style="left:89%;animation-duration:9.7s;animation-delay:-0.9s;--x:-14px"></i><i style="left:67%;animation-duration:8.0s;animation-delay:-3.8s;--x:24px"></i><i style="left:36%;animation-duration:8.7s;animation-delay:-0.8s;--x:41px"></i><i style="left:53%;animation-duration:6.0s;animation-delay:-3.8s;--x:148px"></i><i style="left:62%;animation-duration:7.5s;animation-delay:-10.6s;--x:-71px"></i><i style="left:97%;animation-duration:8.3s;animation-delay:-8.7s;--x:119px"></i><i style="left:40%;animation-duration:7.0s;animation-delay:-3.9s;--x:37px"></i><i style="left:74%;animation-duration:9.8s;animation-delay:-0.8s;--x:-67px"></i><i style="left:34%;animation-duration:7.8s;animation-delay:-7.3s;--x:-75px"></i><i style="left:93%;animation-duration:9.2s;animation-delay:-7.1s;--x:84px"></i><i style="left:57%;animation-duration:6.7s;animation-delay:-4.2s;--x:81px"></i><i style="left:44%;animation-duration:5.1s;animation-delay:-5.1s;--x:-47px"></i><i style="left:78%;animation-duration:5.7s;animation-delay:-0.6s;--x:106px"></i><i style="left:36%;animation-duration:5.8s;animation-delay:-2.7s;--x:10px"></i><i style="left:63%;animation-duration:5.5s;animation-delay:-4.9s;--x:50px"></i><i style="left:35%;animation-duration:10.3s;animation-delay:-9.0s;--x:131px"></i><i style="left:70%;animation-duration:6.7s;animation-delay:-4.6s;--x:1px"></i><i style="left:87%;animation-duration:10.3s;animation-delay:-10.5s;--x:-52px"></i><i style="left:10%;animation-duration:6.1s;animation-delay:-2.6s;--x:-31px"></i><i style="left:1%;animation-duration:7.9s;animation-delay:-6.5s;--x:-23px"></i><i style="left:36%;animation-duration:5.0s;animation-delay:-4.6s;--x:4px"></i><i style="left:78%;animation-duration:8.4s;animation-delay:-10.5s;--x:86px"></i></div>
+<img class="chalk" src="{{ '/assets/wall.png' | relative_url }}" alt="">
+<header class="hero">
+  <p class="tag">Read the signs. Follow the trail.</p>
+  <h1>THREAT<span>HUNTER</span></h1>
+  <p class="sub">DFIR &middot; endpoint tracking &middot; AI security</p>
+  <img class="art" src="{{ '/assets/hunt.png' | relative_url }}" width="820" height="290" alt="Cave painting of hunters stalking a sabertooth tiger">
+  <a class="btn" href="#hunts">Follow the tracks</a>
+</header>
+
+<section>
+  <h2>The way of the hunt</h2>
+  <ol class="loop">
+    <li><strong>Suspect</strong><span>Hypothesis: what beast could be out there?</span></li>
+    <li><strong>Gather</strong><span>Collect the telemetry that would show it.</span></li>
+    <li><strong>Track</strong><span>Read the signs and separate them from noise.</span></li>
+    <li><strong>Trap</strong><span>Turn findings into detections.</span></li>
+  </ol>
+</section>
+
+<section id="hunts">
+  <h2>Hunts</h2>
+  <article class="hide">
+    <span class="status">On the trail (in progress)</span>
+    <h3>AI Log Triage Agent</h3>
+    <p>Hayabusa + AI to summarize Windows event logs with verifiable evidence.</p>
+    <p class="tools"><span>EVTX</span><span>Hayabusa</span><span>MITRE ATT&amp;CK</span></p>
+  </article>
+</section>
+
+<section>
+  <h2>Weapons &amp; tools</h2>
+  <p class="tools"><span>Autopsy</span><span>Hayabusa</span><span>SentinelOne EDR</span><span>Velociraptor</span></p>
+</section>
+
+<section id="log">
+  <h2>The cave wall</h2>
+  <ul class="log">
+    {% for post in site.posts %}
+    <li><time>{{ post.date | date: "%Y-%m-%d" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% else %}
+    <li>The wall is still bare. The first hunt story is coming.</li>
+    {% endfor %}
+  </ul>
+</section>
